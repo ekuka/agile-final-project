@@ -17,7 +17,7 @@ assignees: ''
  ### Acceptance Criteria  
    
  ```gherkin
- Given [some context]
- When [certain action is taken]
- Then [the outcome of action is observed]
+ Given I am logged in as an admin,
+ When I submit valid product details,
+ Then the product should be saved to the database.
  ```
